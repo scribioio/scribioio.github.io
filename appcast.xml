@@ -6,6 +6,36 @@
         <description>Scribio updates</description>
         <language>en</language>
         <item>
+            <title>Version 1.0.0-beta.29</title>
+            <pubDate>Wed, 09 Dec 2026 14:37:23 +0000</pubDate>
+            <sparkle:version>1796826229</sparkle:version>
+            <sparkle:shortVersionString>1.0.0-beta.29</sparkle:shortVersionString>
+            <description><![CDATA[<h2>1.0.0-beta.29</h2>
+<p>A big update: fixing who said what is fast again, playback lines up with the transcript, Pause works properly, Sonalio AI gives clearer answers, and meetings get notes with attachments.</p>
+<h3>Naming speakers</h3>
+<ul><li><strong>Editing and cutting lines is fast again.</strong> Dragging across a line, picking a name and confirming no longer slow the window down, even in long meetings.</li><li><strong>Give part of a line, or a whole line, to someone.</strong> Highlight words in a transcript line and pick a name: the words move to that person at once. Highlight the whole line and the whole line moves. Undo puts it back.</li><li><strong>Honest best matches.</strong> The name picker lists the people most likely to have said the line, and says why when it has nothing to suggest.</li><li><strong>No warning on names you typed.</strong> A name you gave a speaker is never flagged as a possible misreading.</li><li><strong>Less screen text turns into names.</strong> Words read from the meeting window that aren't a person, such as buttons or titles, no longer become speaker names.</li><li><strong>The live window's name column</strong> fits the longest name, with the full name on hover.</li></ul>
+<h3>Listening back</h3>
+<ul><li><strong>Transcript times match the player bar.</strong> The time on a line and the time on the player clock are the same, so clicking a line plays exactly that line.</li><li><strong>Less echo on replay</strong> of meetings recorded on speakers.</li><li><strong>Click a chapter</strong> and the transcript jumps to its first line and marks it.</li><li><strong>The mini-player has its own row</strong> at the bottom of the window instead of covering the page.</li></ul>
+<h3>Recording</h3>
+<ul><li><strong>Pause works properly.</strong> While paused, nothing from the call is transcribed, the pill no longer says transcription has stalled, and stopping during a pause saves the right length.</li><li><strong>The mic no longer gets stuck restarting</strong> after you switch headsets or speakers, and a Bluetooth headset joins once, without a wait.</li><li><strong>A quiet meeting keeps recording.</strong> Silence alone never cancels a recording that has started.</li><li><strong>A quieter pill.</strong> A recording starts with the pill showing for 5 seconds, then it tucks into its tab, which glows red briefly so you can find it. Show, the Dock icon and ⌘⇧L bring it back out.</li><li><strong>The countdown shows on the small tab</strong> instead of a large window.</li><li><strong>Screenshot hotkeys while you record:</strong> ⌃⌥5 takes the window under the pointer, ⌃⌥4 an area, ⌃⌥3 every screen. Each becomes a note at that moment in the meeting. Change or turn off the keys in Settings → General → Shortcuts.</li><li><strong>Screen Recording permission</strong> is set up one step at a time, with Fix and Reopen buttons when macOS needs them.</li></ul>
+<h3>Sonalio AI</h3>
+<ul><li><strong>⌘K opens a search-and-ask panel</strong> from anywhere in Sonalio.</li><li><strong>Better answers.</strong> Answers read the meeting's own record, show action items and decisions as a table with owners and dates, start with the outcome, and quote only what was really said.</li><li><strong>Was this useful?</strong> Every answer and summary asks Yes or No. Your answers teach Sonalio, and the Learning card in Settings → AI shows what it has learned.</li><li><strong>Brief me</strong> prepares you for a meeting from its invite and your past meetings with the same people.</li><li><strong>Glossary</strong> in Settings is folded into groups, and each term can be marked as a person, a company or another kind.</li></ul>
+<h3>Notes and projects</h3>
+<ul><li><strong>Meeting notes with attachments.</strong> A meeting's note page holds text, screenshots and files. Sonalio reads the text in them, and can describe a screenshot after the meeting on Macs with 16 GB or more.</li><li><strong>⌃⌥N outside a meeting</strong> opens a quick note in your Inbox, shown at the top of Projects.</li><li><strong>Project Trash.</strong> Deleting a project asks first and moves it, with its notes and files, to a Trash you can restore from.</li></ul>
+<h3>The window</h3>
+<ul><li><strong>Split view by default,</strong> with the sidebar, the meeting and a side panel that makes room on smaller screens. ⌘J shows or hides the side panel.</li><li><strong>Smoother scrolling</strong> in a meeting's Transcript, Summary, Actions and Chapters tabs.</li><li><strong>The Chapters tab</strong> rearranges itself to fit the window and shows real counts on each chapter.</li></ul>
+<h3>Also</h3>
+<ul><li><strong>Fixed a crash</strong> when stopping a recording while the live window was resizing.</li><li><strong>Your library upgrades itself</strong> on first launch. Nothing you've recorded, named or written is changed.</li></ul>]]></description>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:minimumUpdateVersion>1794881235</sparkle:minimumUpdateVersion>
+            <sparkle:channel>beta</sparkle:channel>
+            <enclosure
+                url="https://github.com/scribioio/scribioio.github.io/releases/download/v1.0.0-beta.29/Sonalio-1.0.0-beta.29.dmg"
+                length="324981959"
+                type="application/octet-stream"
+                sparkle:edSignature="Q4j5r7U1NlSsGdlrPXFAXboP6S9K9k/aStWGu+YyFHvXh2Zgkom9X1a6WQl0284yBsjCkQnshSMq+kLAqu0MCQ==" />
+        </item>
+        <item>
             <title>Version 1.0.0-beta.27</title>
             <pubDate>Tue, 17 Nov 2026 05:16:20 +0000</pubDate>
             <sparkle:version>1794891800</sparkle:version>
