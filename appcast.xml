@@ -6,6 +6,38 @@
         <description>Scribio updates</description>
         <language>en</language>
         <item>
+            <title>Version 1.0.0-beta.31</title>
+            <pubDate>Wed, 23 Dec 2026 04:36:41 +0000</pubDate>
+            <sparkle:version>1797999776</sparkle:version>
+            <sparkle:shortVersionString>1.0.0-beta.31</sparkle:shortVersionString>
+            <description><![CDATA[<h2>1.0.0-beta.31</h2>
+<p>Setup no longer gets stuck on macOS 27.3, the transcript underlines each word as it plays, and speaker names are read more accurately.</p>
+<h3>Setup</h3>
+<ul><li><strong>Setup no longer gets stuck on macOS 27.3.</strong> That version renamed the Accessibility permission "System &amp; App Protection Override", and setup couldn't be finished without it. Now only the microphone and screen recording are needed to finish setup and record.</li><li><strong>Accessibility is optional on every Mac.</strong> It helps Sonalio put names to speakers by reading them from the meeting window. Without it, recording, transcripts and summaries still work, but browser meetings get no names from the screen and some meetings may be noticed late. A quiet line in the main window offers it later. On macOS 27.3 we haven't yet checked names read this way in a real meeting, so tell us how it does.</li><li><strong>The setup window fits the screen,</strong> and the Meetings page no longer slides out of view while its permission or voice cards show.</li><li><strong>An update no longer reopens the permissions step</strong> for the optional permission alone.</li></ul>
+<h3>Recording</h3>
+<ul><li><strong>Fixed a crash when starting a recording</strong> on a small screen, about 1280 x 800, when no meeting app was open.</li></ul>
+<h3>Listening back</h3>
+<ul><li><strong>The word being spoken is underlined</strong> while a meeting plays. Click a word to play from it. Scrolling away pauses the follow until you press "Back to the playing line".</li></ul>
+<h3>Naming speakers</h3>
+<ul><li><strong>Longer names are read whole.</strong> Family names with several words, suffixes such as Jr, and company tags no longer split or lose a name.</li><li><strong>A company word on everyone's tile is left out of their names,</strong> so a person you already know is recognized instead of being added again.</li><li><strong>Better best guesses.</strong> "Who said this?" now only leads with someone this call gives a reason to suggest, not simply the person you meet most often.</li><li><strong>Back-to-back meetings both get their voices sorted.</strong> The second meeting's voice check now waits its turn instead of being skipped.</li></ul>
+<h3>The live window</h3>
+<ul><li><strong>Buttons no longer go blank</strong> when the live window moves to another display.</li><li><strong>The recording pill stays where VoiceOver or a window manager puts it.</strong></li><li><strong>The small recording tab has fully rounded ends,</strong> and Show brings the full pill out even while you're holding a mouse button somewhere else.</li></ul>
+<h3>Privacy and security</h3>
+<ul><li><strong>Contact details stay safe after the signing change.</strong> An edit Sonalio can't encrypt is refused and your earlier value is kept, and a screenshot it can't encrypt isn't saved.</li><li><strong>Clearer names in macOS password boxes.</strong> New keys say what they are for, such as "Sonalio contact details key". Keys saved earlier keep their old name.</li></ul>
+<h3>Updates</h3>
+<ul><li><strong>Sonalio says when an update is waiting for a meeting,</strong> then installs it and reopens by itself once the meeting is finished. This starts with the update after this one.</li></ul>
+<h3>After this update</h3>
+<ul><li>Install it when no meeting is being recorded or finished. Otherwise the update waits without saying so.</li><li>If you're coming from beta.29 or earlier, macOS asks for screen, audio and accessibility access again, because Sonalio is now signed by Evil Genius MindWorks.</li></ul>]]></description>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:minimumUpdateVersion>1794881235</sparkle:minimumUpdateVersion>
+            <sparkle:channel>beta</sparkle:channel>
+            <enclosure
+                url="https://github.com/scribioio/scribioio.github.io/releases/download/v1.0.0-beta.31/Sonalio-1.0.0-beta.31.dmg"
+                length="327251800"
+                type="application/octet-stream"
+                sparkle:edSignature="w6dJNMWvMiL3E0e7TKIzkQUeABqm1gHwBICHcgRajrnRbxinLFIeXAadt53/CV9bMjAVwqtuZyShn6HZngUiCw==" />
+        </item>
+        <item>
             <title>Version 1.0.0-beta.30</title>
             <pubDate>Tue, 22 Dec 2026 03:59:27 +0000</pubDate>
             <sparkle:version>1797911151</sparkle:version>
@@ -355,6 +387,6 @@
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: OYBm2qqDC1G0vo4EOv3ku3htrDkJ57KClOZModWMchPxcd3Ul8G7srujys4eTI4VjOpvmI+L3nLV6at1+I1YDg==
-length: 64100
+edSignature: 1zUuTziryEu6Frqzh/opEX2EOYYl4ecAQX37xFLCwj18kDXLi2mlUWhF/olnc7yVfu5yhyjw35pOaJ/S513/CA==
+length: 68598
 -->
