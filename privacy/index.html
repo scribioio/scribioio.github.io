@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy Policy — Scribio</title>
+  <title>Privacy Policy — Sonalio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
@@ -38,62 +38,80 @@
     @media (prefers-color-scheme: dark) { a { color:#30CECF; } }
     footer .wrap { padding-top:16px; padding-bottom:16px; font-size:13px; opacity:.85; }
     @media (max-width:600px) { table, thead, tbody, tr, th, td { display:block; } thead { display:none; } tbody th { width:auto; border-bottom:0; padding-bottom:0; } }
+    .table-scroll { overflow-x:auto; border-radius:12px; }
+    @media (max-width:600px) { tbody tr { padding:10px 0; border-bottom:1px solid var(--line); } tbody td { border-bottom:0; padding-top:4px; } tbody td::before { content:attr(data-label); display:block; font:600 11px "JetBrains Mono", ui-monospace, monospace; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin-bottom:2px; } }
   </style>
 </head>
 <body>
   <header><div class="wrap">
-    <a class="brand" href="/" aria-label="Scribio home" style="display:flex;align-items:center;gap:12px"><svg viewBox="100 100 824 824" width="40" height="40" aria-hidden="true"><rect x="100" y="100" width="824" height="824" rx="186" fill="#0A4666"/><rect x="220" y="434" width="56" height="156" rx="28" fill="#F5F1EA"/><rect x="308" y="369" width="56" height="286" rx="28" fill="#F5F1EA"/><rect x="396" y="304" width="56" height="416" rx="28" fill="#F5F1EA"/><rect x="484" y="252" width="56" height="520" rx="28" fill="#F37020"/><rect x="572" y="304" width="56" height="416" rx="28" fill="#F5F1EA"/><rect x="660" y="369" width="56" height="286" rx="28" fill="#F5F1EA"/><rect x="748" y="434" width="56" height="156" rx="28" fill="#F5F1EA"/></svg>Scribio</a>
+    <a class="brand" href="/" aria-label="Sonalio home" style="display:flex;align-items:center;gap:12px"><svg viewBox="100 100 824 824" width="40" height="40" aria-hidden="true"><rect x="100" y="100" width="824" height="824" rx="186" fill="#0A4666"/><rect x="220" y="434" width="56" height="156" rx="28" fill="#F5F1EA"/><rect x="308" y="369" width="56" height="286" rx="28" fill="#F5F1EA"/><rect x="396" y="304" width="56" height="416" rx="28" fill="#F5F1EA"/><rect x="484" y="252" width="56" height="520" rx="28" fill="#F37020"/><rect x="572" y="304" width="56" height="416" rx="28" fill="#F5F1EA"/><rect x="660" y="369" width="56" height="286" rx="28" fill="#F5F1EA"/><rect x="748" y="434" width="56" height="156" rx="28" fill="#F5F1EA"/></svg>Sonalio</a>
     <nav aria-label="Site"><a href="/">Home</a><a href="/privacy/" aria-current="page">Privacy</a><a href="/terms/">Terms</a></nav>
   </div></header>
 
   <main><div class="wrap">
     <h1>Privacy policy</h1>
-    <p class="meta">Last updated 14 October 2026</p>
+    <p class="meta">Last updated December 23, 2026</p>
 
-    <div class="short"><strong>The short version.</strong> Scribio records, transcribes and summarises your meetings on your Mac, and keeps them there. There is no Scribio account, and no Scribio server receives your recordings, transcripts or summaries. Summaries and answers are written by a model running on your Mac. A few things reach the internet only when you ask for them, and each is listed below with how to turn it off.</div>
+    <div class="short"><strong>The short version.</strong> Sonalio records, transcribes and summarizes your meetings on your own device. They stay local and secure on the device that recorded them. No Sonalio server receives your recordings, transcripts or summaries. Summaries and answers are written by a model running on that device. A few things reach the internet, each listed below with when it happens and how to turn it off. One of them is on unless you turn it off: a small daily set of anonymous usage counts. In the EU, the EEA, the UK and Switzerland it starts off.</div>
+    <p><strong>Who we are.</strong> Sonalio is made by Evil Genius Mindworks LLC, 11 Herbert P Almgren Drive A10, Agawam, MA 01001, USA. Questions about privacy: <a href="mailto:accounts@evilgenius.io">accounts@evilgenius.io</a>.</p>
 
-    <h2>1. What stays on your Mac</h2>
+    <h2>1. What stays local and secure on your device</h2>
     <ul>
-      <li>Your recordings, transcripts, summaries, tasks and notes.</li>
-      <li>The people Scribio has identified, their names, and the voice profiles used to recognise them.</li>
-      <li>Face data, if you turn on face recognition: kept encrypted, and only after you agree to it on a separate consent screen.</li>
+      <li>Your recordings, transcripts, summaries, tasks, decisions, notes and screenshots.</li>
+      <li>The people Sonalio has identified, their names, and the voice profiles used to recognize them.</li>
+      <li>Contact details you add to a person (such as an e-mail address), kept encrypted.</li>
+      <li>Face data, if you turn on face recognition. It is kept encrypted, and only after you agree to it on a separate consent screen.</li>
       <li>Meeting titles and attendees read from the calendars on your Mac, with your permission.</li>
       <li>Your settings.</li>
     </ul>
-    <p>All of this is stored in Scribio’s folder on your Mac. Deleting Scribio’s data deletes it.</p>
+    <p>All of this is stored in Sonalio's folder on your Mac. Deleting Sonalio's data deletes it.</p>
 
-    <h2>2. What can leave your Mac, and when</h2>
-    <table>
+    <h2>2. What can leave your device, and when</h2>
+    <div class="table-scroll"><table>
       <thead><tr><th scope="col">What</th><th scope="col">What is sent</th><th scope="col">When</th></tr></thead>
-      <tbody><tr><th scope=row>Downloading a model</th><td>The name of the model file. Model files come <em>to</em> your Mac from Scribio’s download service or Hugging Face; nothing about your meetings is sent.</td><td>When you choose or download a model.</td></tr><tr><th scope=row>Checking for updates</th><td>Your Scribio version and macOS version.</td><td>Once a day if “Check for updates automatically” is on, or when you press Check now.</td></tr><tr><th scope=row>Checking your license</th><td>Your license key and an anonymous identifier for this Mac.</td><td>When you enter a key, and from time to time to confirm it.</td></tr><tr><th scope=row>Feedback</th><td>What you write, an e-mail address if you add one, and your Scribio, macOS and Mac model.</td><td>Only when you press Send.</td></tr><tr><th scope=row>Crash reports</th><td>A crash log with transcript text, names, file paths and other personal details removed.</td><td>Only if you turn on Settings › Privacy › Sharing with Scribio › Send anonymous crash reports. Off unless you turn it on.</td></tr><tr><th scope=row>Durability health</th><td>Counts only — for example how many meetings and backups exist. No titles, names or text.</td><td>Only if you turn it on, in the same place.</td></tr><tr><th scope=row>Backups</th><td>An encrypted copy of your library, to iCloud Drive, Google Drive, OneDrive or a drive you choose. It goes to your account, not to Scribio.</td><td>Only if you set up a backup in Settings › General › Storage.</td></tr><tr><th scope=row>Export to a folder</th><td>Each meeting’s summary and/or transcript, as files in a folder you choose. If that folder is synced by Google Drive, OneDrive or iCloud Drive, that service’s own app uploads it.</td><td>Only if you turn on Settings › Integrations › Export to a folder.</td></tr><tr><th scope=row>iCloud Sync</th><td>Your library, between your own Macs, through your iCloud account.</td><td>Only if you turn it on and it is available in your version.</td></tr></tbody>
-    </table>
+      <tbody>
+        <tr><th scope="row">Downloading a model</th><td data-label="What is sent">The name of the model file. Model files come to your Mac from Sonalio's download service or Hugging Face. Nothing about your meetings is sent.</td><td data-label="When">When you choose or download a model.</td></tr>
+        <tr><th scope="row">Checking for updates</th><td data-label="What is sent">Your Sonalio version and macOS version.</td><td data-label="When">Once a day if "Check for updates automatically" is on, or when you press Check now.</td></tr>
+        <tr><th scope="row">Checking your license</th><td data-label="What is sent">Your license key and a random identifier for this Mac. If anonymous counts are on, also your device type, macOS version, Sonalio version, Mac model family (for example "MacBook Pro", never the exact model or serial number) and a memory range.</td><td data-label="When">When you enter a key, and from time to time to confirm it.</td></tr>
+        <tr><th scope="row">App settings</th><td data-label="What is sent">Nothing about you or your meetings. Sonalio downloads a small signed file that can switch a faulty feature off remotely.</td><td data-label="When">When Sonalio starts.</td></tr>
+        <tr><th scope="row"><strong>Anonymous usage counts</strong></th><td data-label="What is sent">Once a day, two small records. The first covers the day before: how many meetings you recorded (up to 50) and a length range; which kinds of meeting app (Teams, Zoom, Meet, Webex, Slack, browser, in person); which features you used, from a fixed list; which AI model and speech engine; microphone only or microphone plus system audio; your device type, system version and Sonalio version. The second, a data-loss check, holds counts of saved meetings, projects, groups, tags and speakers and how they changed, whether the last update went well, whether a data-loss alert fired, and, for each meeting finished since the last record, ranges for how it turned out (how many lines have no known audio source, how many speakers are unnamed, how much sound was set aside as unusable, how the summary was made and which speech engine was used). Each record carries its own random ID, replaced every 30 days and never linked to you, your license or your e-mail.</td><td data-label="When">Chosen during setup. The switch starts on, except where your Mac's region or time zone is in the EU, the EEA, the UK or Switzerland, or can't be read: there it starts off. If you set up Sonalio before version 1.0.0-beta.32, it was turned on with that update under the same rule, unless you had already said no. Turn it off any time in Settings › Privacy.</td></tr>
+        <tr><th scope="row">Reporting a problem</th><td data-label="What is sent">What you write; your Sonalio and macOS versions; your Mac's model identifier (for example "Mac15,3"), chip type and memory size; which AI models and speech engine are installed; the pass or fail results of Sonalio's built-in health checks; and a diagnostic file only if you choose to attach one, with transcript text, names and file paths removed. It also carries your license key and a random key made for this copy of Sonalio. The report is encrypted on your Mac so that only Sonalio's support system can open it.</td><td data-label="When">Only when you press Send.</td></tr>
+        <tr><th scope="row">Crash reports</th><td data-label="What is sent">Where in Sonalio's code the crash happened (no transcript text, names or file paths), with the same version, model and license details as a problem report, encrypted the same way.</td><td data-label="When">Only if you turn on Settings › Privacy › Send crash reports automatically. Off unless you turn it on.</td></tr>
+        <tr><th scope="row">Backups</th><td data-label="What is sent">An encrypted copy of your library, to iCloud Drive, Google Drive, OneDrive or a drive you choose. It goes to your account, not to Sonalio.</td><td data-label="When">Only if you set up a backup.</td></tr>
+        <tr><th scope="row">Export to a folder</th><td data-label="What is sent">Each meeting's summary and/or transcript, as files in a folder you choose. If that folder is synced by Google Drive, OneDrive or iCloud Drive, that service's own app uploads it.</td><td data-label="When">Only if you turn on Settings › Integrations › Export to a folder.</td></tr>
+        <tr><th scope="row">iCloud Sync</th><td data-label="What is sent">Your library, between your own Macs, through your iCloud account.</td><td data-label="When">Only if you turn it on and it is available in your version.</td></tr>
+      </tbody>
+    </table></div>
+    <p>Sonalio's own servers see the internet address a request comes from, as any website does. Usage counts, problem reports, crash reports and the check-ins that confirm your license are each deleted after 90 days. Your license record is kept while you have a license, and deleted when you ask. Our hosting provider, Cloudflare, may keep technical logs of requests for a short time.</p>
 
-    <h2>3. What Scribio never does</h2>
+    <h2>3. What Sonalio never does</h2>
     <ul>
-      <li>It does not send your recordings, transcripts or summaries to Scribio or to any AI service. Every summary and answer is produced on your Mac.</li>
+      <li>It does not send your recordings, transcripts or summaries to Sonalio or to any AI service. Every summary and answer is produced on your Mac.</li>
       <li>It does not send voice or face data anywhere, and does not sync face data between devices.</li>
-      <li>It contains no advertising and no analytics or tracking tools.</li>
+      <li>It contains no advertising and no third-party analytics or tracking tools. The only usage information it sends is the anonymous daily counts in section 2, which you can turn off.</li>
       <li>It does not sell, rent or share your data.</li>
     </ul>
 
     <h2>4. Voice and face data</h2>
-    <p>Voice profiles and face data are biometric data under laws such as the EU and UK GDPR and the California CCPA. Scribio asks for your consent before it processes faces, keeps face data encrypted on your Mac with a key held in the Mac’s secure storage, discards camera frames once they have been processed, and never sends voice or face data off your Mac. You can delete all of it at any time in Settings › Privacy › Biometrics.</p>
+    <p>Voice profiles and face data are biometric data under laws such as the EU and UK GDPR and the California CCPA. Sonalio asks for your consent before it processes faces. It keeps face data encrypted on your Mac with a key held in the Mac's secure storage, discards camera frames once they have been processed, and never sends voice or face data off your Mac. You can delete all of it at any time in Settings › Privacy › Biometrics.</p>
 
     <h2>5. Your choices</h2>
     <ul>
-      <li>Turn off anything in section 2 in Scribio’s Settings, as listed there.</li>
+      <li>Turn off anything in section 2 in Sonalio's Settings, as listed there.</li>
+      <li>Stop sharing anonymous usage counts in Settings › Privacy. Nothing more is sent from then on.</li>
       <li>Take a copy of everything with Settings › Integrations › Export everything now.</li>
       <li>Delete a meeting from the Meetings list, or your biometric data from Settings › Privacy.</li>
       <li>Correct any name, transcript line or summary directly in the app.</li>
+      <li>Ask us to delete what our servers hold about you, such as your license record or reports, by writing to <a href="mailto:accounts@evilgenius.io">accounts@evilgenius.io</a>. Anonymous usage counts can't be traced back to you, so we can't pick yours out; they are deleted after 90 days.</li>
     </ul>
 
     <h2>6. Children</h2>
-    <p>Scribio is not meant for children under 13 (16 in the EU and UK), and does not knowingly process their data.</p>
+    <p>Sonalio is not meant for children under 13 (16 in the EU and UK), and does not knowingly process their data.</p>
 
     <h2>7. Changes to this policy</h2>
-    <p>When this policy changes, the date at the top changes, and important changes are noted in Scribio’s release notes.</p>
+    <p>When this policy changes, the date at the top changes, and important changes are noted in Sonalio's release notes.</p>
   </div></main>
 
-  <footer><div class="wrap">&copy; 2026 Scribio</div></footer>
+  <footer><div class="wrap">&copy; 2026 Evil Genius Mindworks LLC</div></footer>
 </body>
 </html>
