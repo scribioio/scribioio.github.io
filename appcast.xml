@@ -6,6 +6,28 @@
         <description>Scribio updates</description>
         <language>en</language>
         <item>
+            <title>Version 1.0.0-beta.32</title>
+            <pubDate>Wed, 23 Dec 2026 17:21:02 +0000</pubDate>
+            <sparkle:version>1798045575</sparkle:version>
+            <sparkle:shortVersionString>1.0.0-beta.32</sparkle:shortVersionString>
+            <description><![CDATA[<h2>1.0.0-beta.32</h2>
+<p>Setup takes fewer clicks, and you choose there whether to share anonymous counts.</p>
+<h3>Setup</h3>
+<ul><li><strong>macOS's screen and audio questions are now part of one step.</strong> After you turn on screen recording and Sonalio reopens, it raises macOS's two follow-up questions itself. Choose Allow for both. There are no separate Ask buttons to find anymore.</li><li><strong>You can always continue without an AI model.</strong> The way on shows from the start of the On-device AI step. Without a model, Sonalio still records, transcribes, names speakers and searches.</li><li><strong>The "How recording starts" step scrolls on a short screen,</strong> so nothing is cut off.</li></ul>
+<h3>Privacy</h3>
+<ul><li><strong>"Share anonymous counts" is now a switch in setup,</strong> on the "How recording starts" step, in place of the window that appeared after your first meeting. Once a day, Sonalio sends how many meetings you record, which features you use and how well they worked, how many items you have saved and your device type, with random IDs that change every 30 days. It never sends your audio, transcripts, titles or names.</li><li><strong>The switch starts on in most places, including the US.</strong> It starts off if your Mac's region or time zone is in the EU, EEA, UK or Switzerland, or if the region can't be read.</li><li><strong>If you're already set up and never answered,</strong> this update turns sharing on under the same rule. If you already said yes or no, your answer stays. You can turn it off any time in Settings › Privacy, where "See exactly what is sent" now shows everything the counts include.</li><li><strong>The data-loss check no longer uses a permanent ID.</strong> In beta.31, if sharing was on, this check used one random ID that never changed, although the text said IDs change every 30 days. This update drops that ID and uses one that is replaced every 30 days.</li><li><strong>License checks follow the same switch.</strong> While sharing is on, they also include general information about your device, such as its type and software versions.</li></ul>
+<h3>After this update</h3>
+<ul><li>If you're on beta.30 or earlier, install it when no meeting is being recorded or finished. Otherwise the update waits without saying so.</li><li>If you're coming from beta.29 or earlier, macOS asks for screen, audio and accessibility access again, because Sonalio is now signed by Evil Genius MindWorks.</li></ul>]]></description>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:minimumUpdateVersion>1794881235</sparkle:minimumUpdateVersion>
+            <sparkle:channel>beta</sparkle:channel>
+            <enclosure
+                url="https://github.com/scribioio/scribioio.github.io/releases/download/v1.0.0-beta.32/Sonalio-1.0.0-beta.32.dmg"
+                length="327252705"
+                type="application/octet-stream"
+                sparkle:edSignature="uuzXgzzDbKYGQiw7/RfZC0s1TEKcoVNVIoa02xnpZUS+f12/nWdzPN5QD9WhJMUdwQQ8vBOb4lFXXODfXRgIAg==" />
+        </item>
+        <item>
             <title>Version 1.0.0-beta.31</title>
             <pubDate>Wed, 23 Dec 2026 04:36:41 +0000</pubDate>
             <sparkle:version>1797999776</sparkle:version>
@@ -387,6 +409,6 @@
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 1zUuTziryEu6Frqzh/opEX2EOYYl4ecAQX37xFLCwj18kDXLi2mlUWhF/olnc7yVfu5yhyjw35pOaJ/S513/CA==
-length: 68598
+edSignature: 07F8noUaQeX5REUUY3PQm9yx9cbc5f1ly3if0cJx62Oe4mIfDUKjjuo3JAWZ+E6yB1TuqVr0HRmDDkwit9/QBQ==
+length: 71996
 -->
